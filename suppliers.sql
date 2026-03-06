@@ -1,0 +1,1 @@
+SELECT * FROM labinventorydb.suppliers;

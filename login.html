@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Inventory Manager</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="login-page">
+    <div class="login-container">
+        <h1 class="login-title">Inventory Manager</h1>
+        <p class="login-subtitle">Sign in to manage your inventory</p>
+
+        <!-- LOGIN FORM -->
+        <form id="login-form" class="auth-form">
+            <div class="form-group">
+                <label for="login-username">Username</label>
+                <input type="text" id="login-username" placeholder="Enter username" required autocomplete="username" />
+            </div>
+            <div class="form-group">
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password" placeholder="Enter password" required autocomplete="current-password" />
+            </div>
+            <button type="submit" class="auth-btn login-btn">Sign In</button>
+            <p id="login-message" class="auth-message"></p>
+        </form>
+
+        <!-- REGISTER FORM (hidden by default) -->
+        <form id="register-form" class="auth-form" style="display: none;">
+            <div class="form-group">
+                <label for="reg-username">Username</label>
+                <input type="text" id="reg-username" placeholder="Choose a username (3-50 chars)" required autocomplete="username" />
+            </div>
+            <div class="form-group">
+                <label for="reg-password">Password</label>
+                <input type="password" id="reg-password" placeholder="Choose a password (6+ chars)" required autocomplete="new-password" />
+            </div>
+            <div class="form-group">
+                <label for="reg-password-confirm">Confirm Password</label>
+                <input type="password" id="reg-password-confirm" placeholder="Re-enter password" required autocomplete="new-password" />
+            </div>
+            <button type="submit" class="auth-btn register-btn">Create Account</button>
+            <p id="register-message" class="auth-message"></p>
+        </form>
+
+        <div class="auth-toggle">
+            <p id="toggle-text">Don't have an account? <a href="#" id="toggle-link">Create one</a></p>
+        </div>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>

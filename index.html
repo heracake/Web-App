@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inventory Manager</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <div id="header-text-container">
+            <h1 class="new-title">Inventory Tracker and Management</h1>
+        </div>
+        <span id="welcome-user"></span>
+        <button id="logout-btn" title="Sign out">Logout</button>
+    </header>
+    <section id="inventory">
+        <h2>Component Stock Status</h2>
+        <input type="text" id="inventory-filter" placeholder="Search for a part name..." />
+        <div id="inventory-list"></div>
+    </section>
+    <section id="controls" style="display: none;">
+        <h2>Update Stock: <span id="current-item-name"></span></h2>
+        <div class="control-panel-content">
+            <input type="number" id="qty-input" placeholder="Quantity" min="1" value="1" />
+            <div class="control-buttons">
+                <button id="use-button" class="use-btn">Use (Subtract)</button>
+                <button id="restock-button" class="restock-btn">Restock (Add)</button>
+            </div>
+            <p id="control-message" class="message"></p>
+        </div>
+    </section>
+    <section id="management">
+        <h2>Inventory Management</h2>
+        <div class="management-panel">
+            <h3>Add New Component</h3>
+            <div class="control-panel-content">
+                <input type="text" id="new-part-name-input" placeholder="Component Name" />
+                <input type="number" id="new-part-qty-input" placeholder="Initial Qty" min="0" value="1" />
+                <button id="add-part-button" class="restock-btn">Add Component</button>
+            </div>
+        </div>
+        <hr style="margin: 30px 0; border: none; border-top: 1px solid #dee2e6;">
+        <div class="management-panel">
+            <h3>Delete Selected Component</h3>
+            <p>Deletes the currently **selected** item permanently. </p>
+            <div class="control-panel-content">
+                <button id="delete-part-button" class="delete-btn">Delete Component</button>
+            </div>
+        </div>
+        <p id="management-message" class="message" style="margin-top: 20px; font-weight: bold;"></p>
+    </section>
+    <footer><p>&copy; 2025 Inventory System</p></footer>
+    <button id="chat-toggle-btn" title="Open Assistant">💬</button>
+    <div id="chat-panel" class="hidden">
+        <div class="chat-header">
+            <span class="chat-title">Inventory Assistant</span>
+            <button id="chat-close-btn">&times;</button>
+        </div>
+        <div id="chat-messages">
+            <div class="message bot-message">Hello! I am your Inventory Assistant.</div>
+        </div>
+        <div class="chat-input-container">
+            <input type="text" id="chat-input" placeholder="Ask a question..." />
+            <button id="chat-send-btn">Send</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
